@@ -12,7 +12,7 @@
  *   --chain-test  run the whole chain with the placeholder programs without waiting, print the trace and
  *                 check it; exits 0 when the sequence was right (needs no game files)
  *   --keys        PORT: key bindings, "name=code,..." for the actions not on their default keys (the launcher's
- *                 Key Bindings dialog; keymap.c, PORTING.md). Without it every key goes to the game as it is
+ *                 Key bindings page; keymap.c, PORTING.md). Without it every key goes to the game as it is
  *   --frame-ticks PORT: the game speed, at least N retrace ticks (70.09 a second) a frame in flight on top of the original's pacing
  *                 (default HOST_DEFAULT_FRAME_TICKS = 7, 10 frames a second; 0 = the original pacing only, about 17 frames a second)
  *   --version     print the version and exit

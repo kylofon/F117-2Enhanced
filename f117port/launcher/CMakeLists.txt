@@ -27,7 +27,6 @@ add_executable(f117elauncher WIN32
     game.cpp
     icon.cpp
     keys.cpp
-    keysdialog.cpp
     launcher.cpp
     settings.cpp
 )

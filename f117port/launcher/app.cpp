@@ -18,14 +18,14 @@ public:
             else if (wxString(argv[i]) == "--print-command" && i + 1 < argc) printTo = argv[++i];
         }
         if (printTo.empty() && !wxApp::OnInit()) return false;  // it rejects the two headless options above
-        auto* dialog = new LauncherDialog;
+        auto* frame = new LauncherFrame;
         if (!printTo.empty()) {
-            dialog->PrintCommand(printTo);  // the ctest reads the file
-            dialog->Destroy();
+            frame->PrintCommand(printTo);  // the ctest reads the file
+            frame->Destroy();
             return false;  // no event loop: the process ends here
         }
-        SetTopWindow(dialog);
-        dialog->Show();
+        SetTopWindow(frame);
+        frame->Show();
         return true;
     }
 };

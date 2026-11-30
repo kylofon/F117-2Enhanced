@@ -1,5 +1,5 @@
 #pragma once
-/* PORT: key bindings (keymap.c; the launcher's Key Bindings dialog).
+/* PORT: key bindings (keymap.c; the launcher's Key bindings page).
  * A key is an XT set-1 make code, KEYMAP_GREY = sent after an E0 prefix, with the modifiers held with it. */
 #include "types.h"
 

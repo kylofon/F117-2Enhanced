@@ -1,4 +1,4 @@
-/* PORT: key bindings (the launcher's Key Bindings dialog); not in the original, which has fixed keys.
+/* PORT: key bindings (the launcher's Key bindings page); not in the original, which has fixed keys.
  *
  * Keys are XT set-1 make codes as host.c sends them (KEYMAP_GREY = sent after an E0 prefix) with the
  * modifiers held with them (KEYMAP_SHIFT / CTRL / ALT). While VGAME runs, a key bound to an action is sent

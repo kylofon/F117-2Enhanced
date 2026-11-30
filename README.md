@@ -18,7 +18,7 @@ Status and plan: [PLAN.md](PLAN.md) (as a page: `python tools/plan_site.py`, the
   HUD and cockpit MFDs move smoothly between the game's steps.
 * **Mac cockpit** (optional): the Mac release's 640x480 cockpit and side-view pictures from your own Mac copy
   (below).
-* **Launcher** with an Enhanced box, and `--classic`: the original picture and behaviour, as the faithful port.
+* **Launcher** with an Enhanced page, and `--classic`: the original picture and behaviour, as the faithful port.
 
 See [CHANGELOG.md](CHANGELOG.md).
 
@@ -26,7 +26,7 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 1. **You need the original game**: your own copy of the *F-117A Nighthawk Stealth Fighter 2.0* files (`F117.COM`,
    `SETUP.EXE`, `START.EXE`, `VGAME.EXE` and the rest). The launcher tells you which file is missing.
-2. **Unzip** `F117-Enhanced-v0.3.0-win64.zip` into a folder of your choice.
+2. **Unzip** `F117-Enhanced-v0.4.0-win64.zip` into a folder of your choice.
 3. **Start `f117-enhanced-launcher.exe`** and point **Folder** at your game files (or copy them into the `Game`
    folder beside it). The folder must be writable: the game saves your pilot roster there.
 4. Set the Enhanced options if you like and press **Play**. In SETUP answer **N** for the joystick and **2** for AdLib.
@@ -79,8 +79,8 @@ version, the game can use them instead of the PC pictures: the front cockpit wit
 readouts are shown in the Mac panel's places) and the looking-out views. Nothing of the Mac release is part of this
 project: point the game at your own copy (the release is at the
 [Internet Archive](https://archive.org/details/f117a_stealth_fighter); while the Mac art is missing, clicking the
-launcher's warning sign opens that page). In the launcher tick **Mac cockpit** and choose the release's StuffIt archive as
-**Mac art** (e.g. `f117a_stealth_fighter.sit` or `F-117a_Stealth_Fighter_2.1.sit`; the update archives hold no pictures);
+launcher's warning sign opens that page). In the launcher tick **Mac cockpit** (**Game settings > Graphics…**) and choose
+the release's StuffIt archive as **Mac art** on the first screen (e.g. `f117a_stealth_fighter.sit` or `F-117a_Stealth_Fighter_2.1.sit`; the update archives hold no pictures);
 on the command line, `--mac-art "C:/Games/f117a_stealth_fighter.sit"`. The pictures are read from the archive each start,
 nothing is written. Play stays greyed out while the archive has no cockpit pictures.
 
@@ -123,13 +123,17 @@ To make a double-clickable `F-117A Enhanced.app` (SDL3 bundled; asks for the gam
 
 ## Launcher
 
-`f117-enhanced-launcher.exe` is the faithful port's launcher (game folder, window, speed, sound, key bindings)
-plus an **Enhanced** box; its settings are kept in `%APPDATA%\F-117A Enhanced\settings.ini`.
+`f117-enhanced-launcher.exe` is the faithful port's launcher; its settings are kept in
+`%APPDATA%\F-117A Enhanced\settings.ini`. The first screen shows only the game files: **Folder**, **Program** and
+**Mac art** (greyed out unless **Mac cockpit** is on). The **Game settings** menu opens a page each, with **Apply** and
+**Cancel** (or Esc): **Options…** (speed, sound, **Classic**: the original game, greying out the Enhanced options),
+**Graphics…** and **Key bindings…**. The Graphics page: **Aspect**, **Window size**, **Start in full screen**, and
+the Enhanced options:
 
 * **Render scale**: Auto, or 1 to 8 times the original 320x200.
 * **Frame rate** (`--fps`): Monitor (the default, not passed), 60, 30 or Off.
 * **Wide view**, **Smooth distance shading**, **True night**.
-* **Classic**: the original game; greys out the options above.
+* **Mac cockpit**: the Mac release's pictures from the **Mac art** file (above).
 
 ## Layout
 

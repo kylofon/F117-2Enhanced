@@ -3,7 +3,6 @@
 
 #include <wx/button.h>
 #include <wx/dialog.h>
-#include <wx/settings.h>
 #include <wx/sizer.h>
 #include <wx/stattext.h>
 
@@ -246,7 +245,6 @@ int AskKey(wxWindow* parent, const wxString& action) {
     prompt->SetFont(dialog.GetFont().Bold());
     all->Add(prompt, 0, wxLEFT | wxRIGHT | wxTOP, pad);
     auto* hint = new wxStaticText(&dialog, wxID_ANY, "Shift, Ctrl or Alt can be held with it. Esc cancels.");
-    hint->SetForegroundColour(wxSystemSettings::GetColour(wxSYS_COLOUR_GRAYTEXT));
     all->Add(hint, 0, wxLEFT | wxRIGHT | wxTOP, dialog.FromDIP(6));
     auto* problem = new wxStaticText(&dialog, wxID_ANY, wxEmptyString);
     problem->SetForegroundColour(*wxRED);
